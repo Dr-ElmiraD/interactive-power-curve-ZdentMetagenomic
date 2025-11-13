@@ -49,6 +49,30 @@ fig.update_layout(
     template="plotly_white"
 )
 
+fig.add_annotation(
+    text="drelmira-bioinformatic.com",
+    xref="paper",
+    yref="paper",
+    x=0.5,
+    y=0.5,
+    showarrow=False,
+    font=dict(size=40, color="rgba(120,120,120,0.35)"),
+    opacity=0.4
+)
+
+fig.add_annotation(
+    text="github.com/Dr-ElmiraD/interactive-power-curve-ZdentMetagenomic",
+    xref="paper",
+    yref="paper",
+    x=0.99,
+    y=0.01,
+    showarrow=False,
+    xanchor="right",
+    yanchor="bottom",
+    font=dict(size=12, color="rgba(120,120,120,0.7)"),
+    opacity=0.8
+)
+
 fig.write_html(
     "power_curve_interactive.html",
     include_plotlyjs="cdn",
